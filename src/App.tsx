@@ -4,9 +4,9 @@ import './App.css'
 import comingSoonAnimation from './assets/coming-soon-lottie.json'
 
 const launchHighlights = [
-  'Brend strategiyasi',
   'Rəqəmsal məhsullar',
-  'Yaradıcı kampaniyalar',
+  'İnternet bank',
+  'Mobil bank',
 ]
 
 const Lottie = (
@@ -40,10 +40,10 @@ function App() {
           </p>
 
           <div className="cta-row">
-            <a className="primary-cta" href="mailto:hello@wedoo.az">
+            <a className="primary-cta" href="mailto:info@wedoo.az">
               Bizimlə əlaqə
             </a>
-            <p className="availability">Sorğular üçün: hello@wedoo.az</p>
+            <p className="availability">Sorğular üçün: info@wedoo.az</p>
           </div>
 
           <ul className="highlight-list" aria-label="Wedoo focus areas">
